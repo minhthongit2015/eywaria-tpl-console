@@ -1,0 +1,28 @@
+{
+  "name": "@eywaria-tpl-console/eywarian",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Eywaria-facing entity definition and API contract for the console app template",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@eywaria/eywaria-core": "workspace:*",
+    "@eywaria/eywarian-core": "workspace:*",
+    "@eywaria-tpl-console/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "typescript": "6.0.3"
+  }
+}

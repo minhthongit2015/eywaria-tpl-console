@@ -1,0 +1,38 @@
+{
+  "name": "@eywaria-tpl-console/cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The shipped binary: parseArgs entry, stdout/stderr split, exit codes, and Eywaria registration",
+  "bin": {
+    "console-app": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "main": "dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "dev": "tsx watch --conditions=development src/index.ts",
+    "build": "tsup",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@eywaria-tpl-console/client": "workspace:*",
+    "@eywaria-tpl-console/core": "workspace:*",
+    "@eywaria-tpl-console/eywarian": "workspace:*",
+    "dotenv": "17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21",
+    "tsup": "8.5.1",
+    "tsx": "4.22.3",
+    "typescript": "6.0.3"
+  }
+}

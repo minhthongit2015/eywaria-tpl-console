@@ -1,0 +1,29 @@
+{
+  "$schema": "../../eywaria/packages/system/cli/registry-cli/schema/eywaria.registration.schema.json",
+  "schemaVersion": 1,
+  "eywarians": [
+    {
+      "eywarianId": "eywaria-tpl-console",
+      "displayName": "Console app",
+      "kind": "standalone",
+      "definitions": ["packages/eywarian/src"],
+      "layer": {
+        "mode": "inherit"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "id": "eywaria-tpl-console-cli",
+      "name": "Console app",
+      "kind": "cli",
+      "channels": ["cli-release"],
+      "path": "packages/cli",
+      "eywarian": "eywaria-tpl-console",
+      "build": {
+        "command": "pnpm build",
+        "output": "dist"
+      }
+    }
+  ]
+}
